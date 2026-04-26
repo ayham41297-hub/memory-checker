@@ -1,0 +1,9 @@
+# RAM Checker
+
+This script monitors system memory usage.
+
+## Usage
+./ram_checker.sh
+
+## Example
+Memory usage is high: 85%
